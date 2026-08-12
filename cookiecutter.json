@@ -1,0 +1,5 @@
+{
+    "project_name": "fastapi-project",
+    "setup_git": ["y", "n"],
+    "setup_development_branch": ["y", "n"]
+}
